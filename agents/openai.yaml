@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitHub SSH 发布助手"
+  short_description: "帮助新手配置 GitHub SSH、推送仓库、打标签和发布 skill。"
+  default_prompt: "使用 GitHub SSH 发布助手，带我一步步把本地项目推送到 GitHub。"
